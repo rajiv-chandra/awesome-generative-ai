@@ -65,6 +65,7 @@ A curated compilation of resources, tools, libraries, and applications related t
 -   [This Image Does Not Exist](https://thisimagedoesnotexist.com/) - Test your skill at determining if an image is human or computer-generated.
 -   [Have I Been Trained?](https://haveibeentrained.com/) - Discover if your image has been utilized in training popular AI art models.
 -   [AI Dungeon](https://aidungeon.io/) - A text-based adventure-story game directed (and starred in) by you, with AI bringing it to life.
+-   [Auferet](https://auferet.com/) - An AI game master for solo text adventures and tabletop RPGs that remembers your story and reads your own uploaded lore.
 -   [Clickable](https://www.clickable.so/) - Generate ads in seconds with AI. Beautiful, brand-consistent, and highly converting ads for all marketing channels.
 -   [Scale Spellbook](https://scale.com/spellbook) - Build, compare, and deploy large language model apps with Scale Spellbook.
 -   [Scenario](https://www.scenario.com/) - AI-generated gaming assets.
