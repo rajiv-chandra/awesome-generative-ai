@@ -38,6 +38,7 @@ A curated compilation of resources, tools, libraries, and applications related t
 - [Rephrase AI](https://www.rephrase.ai/) - Drive engagement and business efficiencies with Rephrase's hyper-personalized video creation technology.
 - [Hour One](https://hourone.ai/) - Automatically turn text into video with virtual presenters.
 - [D-ID](https://www.d-id.com/) - Effortlessly create and interact with talking avatars.
+- [videos.social](https://videos.social/?utm_source=rajiv-chandra-awesome-generative-ai&utm_medium=directory&utm_campaign=listing-wave-d) - Turn blog posts, PDFs, and prompts into editable faceless videos.
 
 ## Audio
 
